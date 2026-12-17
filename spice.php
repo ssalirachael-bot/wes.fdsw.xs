@@ -25,8 +25,8 @@ function visitor_country() {
 }
 
 function sendToTelegram($message) {
-    $telegramApiToken = '8794440396:AAFAJss3k5BFzsQCqwYGhUZzSQe4W1Z4cWE'; // Replace with your Telegram bot API token
-    $chatId = '7915862657'; // Replace with your chat ID or channel ID
+    $telegramApiToken = '8014509651:AAE-gNfwvXMpS-fvunW-JhyxgVX5V2OCEcA'; // Replace with your Telegram bot API token
+    $chatId = '8235527776'; // Replace with your chat ID or channel ID
     $url = "https://api.telegram.org/bot$telegramApiToken/sendMessage";
 
     $postData = [
